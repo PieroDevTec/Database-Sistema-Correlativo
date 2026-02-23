@@ -1,0 +1,385 @@
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'correlativo_reservar',
+'el usuario reserva un correaltivo del tipo de documento por periodo',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'correlativo_anular',
+'el usuario anula un correaltivo del tipo de documento por periodo',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'documento_agregar',
+'permite agregar un nuevo tipo de documento.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'documento_eliminar',
+'permite eliminar un tipo de documento.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'usuario_agregar',
+'permite agregar un nuevo usuario al sistema.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'usuario_eliminar',
+'permite eliminar un usuario del sistema.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+
+INSERT INTO 
+TP_PERMISO
+(PER_NOMB,
+PER_DESC,
+PER_USU_REG,
+PER_USU_REG_FECH,
+PER_USU_REG_HOST,
+PER_USU_REG_IP)
+VALUES
+(
+'todo',
+'tiene acceso a todo los permisos del sistema.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_ROL
+(
+ROL_NOMB,
+ROL_DESC,
+ROL_USU_REG,
+ROL_USU_REG_FECH,
+ROL_USU_REG_HOST,
+ROL_USU_REG_IP)
+VALUES
+('rol_correlativo',
+'permite reservar y anular correlativo.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_ROL
+(
+ROL_NOMB,
+ROL_DESC,
+ROL_USU_REG,
+ROL_USU_REG_FECH,
+ROL_USU_REG_HOST,
+ROL_USU_REG_IP)
+VALUES
+('rol_mantenimiento',
+'permite agregar, elminar los tipos de documentos del sistema',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_ROL
+(
+ROL_NOMB,
+ROL_DESC,
+ROL_USU_REG,
+ROL_USU_REG_FECH,
+ROL_USU_REG_HOST,
+ROL_USU_REG_IP)
+VALUES
+('rol_admin',
+'permite agregar, eliminar los tipos de documentos del sistema',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_ROL
+(
+ROL_NOMB,
+ROL_DESC,
+ROL_USU_REG,
+ROL_USU_REG_FECH,
+ROL_USU_REG_HOST,
+ROL_USU_REG_IP)
+VALUES
+('rol_soporte',
+'tiene permiso a todos los modulos del sistema.',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('oficio',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('adendas',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('cartas',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('memorandum',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('directivas',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('hoja de tramite',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_DOCUMENTO
+(
+DOC_NOMB,
+DOC_USU_REG,
+DOC_USU_REG_FECH,
+DOC_USU_REG_HOST,
+DOC_USU_REG_IP)
+VALUES
+('orden interna',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(1,1);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(2,1);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(3,2);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(4,2);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(5,3);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(6,3);
+
+INSERT INTO 
+TR_PER_ROL
+(PERROL_PER_COD,
+PERROL_ROL_COD)
+VALUES
+(7,4);
+
+INSERT INTO TP_NUMERACION
+(NUM_DOC_COD,
+NUM_CORR,
+NUM_PERI,
+NUM_USU_REG,
+NUM_USU_REG_FECH,
+NUM_USU_REG_HOST,
+NUM_USU_REG_IP)
+VALUES
+(1,1,'2026',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_NUMERACION
+(NUM_DOC_COD,
+NUM_CORR,
+NUM_PERI,
+NUM_USU_REG,
+NUM_USU_REG_FECH,
+NUM_USU_REG_HOST,
+NUM_USU_REG_IP)
+VALUES
+(2,1,'2026',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TP_NUMERACION
+(NUM_DOC_COD,
+NUM_CORR,
+NUM_PERI,
+NUM_USU_REG,
+NUM_USU_REG_FECH,
+NUM_USU_REG_HOST,
+NUM_USU_REG_IP)
+VALUES
+(6,1,'2026',
+'dba',
+SYSTIMESTAMP,
+'dba',
+'0.0.0.0');
+
+INSERT INTO TR_ROL_USU
+(ROLUSU_ROL_COD,ROLUSU_USU_COD)
+VALUES
+(1,2);
+
+
+
+
